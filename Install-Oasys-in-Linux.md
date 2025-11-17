@@ -1,6 +1,6 @@
 ## Check/Install Python
 
-OASYS2 will work with any Python >=3.11.8, <=3.13.9, but the last is recommended. If your system do not have any Python version compatible, please install it. We support only the official [Python.org](https://www.python.org/downloads/) distribution. OASYS could work with Anaconda, but we do not support it.
+OASYS2 will work with any Python >=3.11.8, <=3.13.9, but the last is recommended. If your system do not have any Python version compatible, please install it. We support only the official [Python.org](https://www.python.org/downloads/) distribution. OASYS2 could work with Anaconda, but we do not support it.
 
 ## Install OASYS2
 
