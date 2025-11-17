@@ -1,6 +1,6 @@
 ## 1) Install the Oasys App in your system 
 
-[Oasys2,0](https://anl.box.com/s/mpo043riyt6x4vb7p0mxxo6xknmcxy7n) (MacOS >= 14.0), running on python 3.13.9
+[Oasys2.0](https://anl.box.com/s/mpo043riyt6x4vb7p0mxxo6xknmcxy7n) (MacOS >= 14.0), running on python 3.13.9
 
 ## 2) Fix the App attributes
 
