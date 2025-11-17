@@ -1,8 +1,8 @@
-## 1) Install the Oasys App in your system 
+## Install the Oasys App in your system 
 
 [Oasys2.0](https://anl.box.com/s/mpo043riyt6x4vb7p0mxxo6xknmcxy7n) (MacOS >= 14.0), running on python 3.13.9
 
-## 2) Fix the App attributes
+## Fix the App attributes
 
 **After installing and running the application for the first time, a popup with the message: "Oasys2.0 is damaged and can't be opened. You should move it to the trash." could appear.**
 
@@ -16,7 +16,7 @@ and type the following command:
 xattr -d com.apple.quarantine Oasys2.0.app
 ```
 
-## 3) Fix Rosetta attributes (MacOS >= 15)
+## Fix Rosetta attributes (MacOS >= 15)
 
 Right-click the app and select Get Info. In the "Get Info" window, deselect "Open using Rosetta".
 
