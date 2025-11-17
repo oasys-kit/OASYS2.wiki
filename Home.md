@@ -9,5 +9,5 @@ This wiki contains instructions to install Oasys2 in your system:
 
 
 
-<img width="871" height="581" alt="oasys-splash-screen copy" src="https://github.com/user-attachments/assets/c1ff57ed-f9fe-420c-a9e5-c45065c4df91" />
+<img width="610" height="407" alt="oasys-splash-screen" src="https://github.com/user-attachments/assets/c1ff57ed-f9fe-420c-a9e5-c45065c4df91" />
 
