@@ -13,7 +13,7 @@ To fix the problem, open a terminal (Applications-->Utilities-->Terminal):
 and type the following command:
 
 ```
-xattr -d com.apple.quarantine Oasys2.0.app
+xattr -d com.apple.quarantine /Applications/Oasys2.0.app
 ```
 
 ## Fix Rosetta attributes (MacOS >= 15)
