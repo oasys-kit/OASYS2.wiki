@@ -18,6 +18,6 @@ xattr -d com.apple.quarantine /Applications/Oasys2.0.app
 
 ## Fix Rosetta attributes (MacOS >= 15)
 
-Right-click the app and select Get Info. In the "Get Info" window, deselect "Open using Rosetta".
+Right-click the app and select Get Info. In the "Get Info" window, deselect "Open using Rosetta". A restart of the computer could be required.
 
 Then, you should be able to run the application normally.
