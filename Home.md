@@ -1,3 +1,7 @@
+
+<img width="500" height="333" alt="oasys-splash-screen" src="https://github.com/user-attachments/assets/d776255a-83c9-4611-89fd-12a3330b506a" />
+
+
 This wiki contains instructions to install Oasys2 in your system:
 
 - **Mac Users:** Follow the instructions [here](https://github.com/oasys-kit/OASYS2/wiki/Install-Oasys-in-MacOS)
