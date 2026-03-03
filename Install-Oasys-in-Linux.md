@@ -19,7 +19,11 @@ Once the virtual environment is active:
 ```
 python -m pip install oasys2
 ```
-
+In addition, as optional library:
+```
+python -m pip install xraylib
+```
+ 
 ### Start OASYS2
 
 from your virtual environment:
