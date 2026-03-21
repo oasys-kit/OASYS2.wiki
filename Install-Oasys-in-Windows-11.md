@@ -13,5 +13,6 @@ High DPI displays may cause some problem to run Oasys. The solution is to overri
 2. In the Compatibility tab, Click "Change high DPI settings"
 3. Check "Override high DPI scaling behavior" and select "System (Enhanced)"
 4. Click Ok and then Ok or Apply.
+5. Repeat for the ```pythonw.exe``` executable.
 
 <img width="659" height="466" alt="windows_high_dpi" src="https://github.com/user-attachments/assets/724b665d-b6ca-4e9d-9356-b8035af93659" />
