@@ -10,7 +10,6 @@ This wiki contains instructions to install Oasys2 in your system:
 
 ##
 
-**The software is currently in its BETA release. It is open to the public, with the warning that it is still unstable, pre-production software.**
 Instructions for the previous version of OASYS (Oasys1.3) can be found [here](https://github.com/oasys-kit/oasys-installation-scripts/wiki).
 
 ## 
