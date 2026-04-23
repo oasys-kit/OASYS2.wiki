@@ -15,5 +15,5 @@ Instructions for the previous version of OASYS (Oasys1.3) can be found [here](ht
 
 ## 
 
-<img width="1600" height="500" alt="oasys-wiki" src="https://github.com/user-attachments/assets/5d94016c-a4b8-40e3-b840-36c7a38c9381" />
+<img width="1600" height="500" alt="oasys-wiki" src="https://github.com/user-attachments/assets/2bebd407-fdc8-4175-a773-a7747098ac81" />
 
