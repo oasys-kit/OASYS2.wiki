@@ -34,4 +34,4 @@ python -m oasys2.canvas
 
 On the welcome screen, click the button "Add-Ons" and install the required Add-ons.
 
-<img width="732" height="530" alt="Screenshot 2025-11-17 at 10 36 54 AM" src="https://github.com/user-attachments/assets/00cba5c4-5bf9-4993-997d-07e0eeb7d8b9" />
+<img width="732" height="530" alt="Screenshot 2026-04-23 at 3 15 55 PM" src="https://github.com/user-attachments/assets/dc089570-422c-4580-9a45-04e3522d9de2" />
