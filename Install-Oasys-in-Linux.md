@@ -57,9 +57,9 @@ source "$VENV/bin/activate"
 exec python -m oasys2.canvas "$@"
 ```
 
-save it where is convenient to you, then type on a bash terminal: ```chmod +x start_oasys2.sh```.
+Save it wherever is most convenient for you, then enter the following command in a Bash terminal: ```chmod +x start_oasys2.sh```.
 
-Create ```~/.local/share/applications/oasys2.desktop```:
+Then, create ```~/.local/share/applications/oasys2.desktop```:
 
 ```
 [Desktop Entry]
@@ -73,16 +73,16 @@ Categories=Science;Education;
 StartupNotify=true
 ```
 
-Modify the paths according to where you saved the script and where you positioned the icon, that can be downloaded [here](https://anl.box.com/s/c04hm60zlq6ei47wwr5nkhwxsq0idsch).
+Modify the paths to match the locations where you saved the script and placed the icon, which can be downloaded [here](https://anl.box.com/s/c04hm60zlq6ei47wwr5nkhwxsq0idsch).
 
-On a bash terminal, type:
+On a Bash terminal, type:
 
 ```
 chmod +x ~/.local/share/applications/oasys2.desktop
 update-desktop-database ~/.local/share/applications 2>/dev/null || true
 ```
 
-Then:
+Then, type:
 
 ```
 cp ~/.local/share/applications/oasys2.desktop ~/Desktop/
@@ -90,7 +90,7 @@ chmod +x ~/Desktop/oasys2.desktop
 gio set ~/Desktop/oasys2.desktop metadata::trusted true   # GNOME/Nautilus
 ```
 
-You should see the Oasys2 icon appear on your desktop. Double-clicking it should activate OASYS2.
+You should see the OASYS2 icon appear on your desktop. Double-click it to launch OASYS2.
 
 <img width="388" height="150" alt="icon" src="https://github.com/user-attachments/assets/6264aaa8-3e94-4199-b731-6f900a099fff" />
 
