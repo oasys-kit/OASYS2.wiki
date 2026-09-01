@@ -35,3 +35,58 @@ python -m oasys2.canvas
 On the welcome screen, click the button "Add-Ons" and install the required Add-ons.
 
 <img width="732" height="530" alt="Screenshot 2026-04-23 at 3 15 55 PM" src="https://github.com/user-attachments/assets/dc089570-422c-4580-9a45-04e3522d9de2" />
+
+### Create Desktop application and Link on Desktop
+
+create the script ```start_oasys.sh```:
+
+```
+#!/usr/bin/env bash
+set -euo pipefail
+
+VENV="${VENV:-$HOME/venvs/oasys2}"
+
+if [[ ! -f "$VENV/bin/activate" ]]; then
+    echo "No virtualenv at $VENV" >&2
+    exit 1
+fi
+
+# shellcheck disable=SC1091
+source "$VENV/bin/activate"
+
+exec python -m oasys2.canvas "$@"
+```
+
+save it where is convenient to you, then type on a bash terminal: ```chmod +x start_oasys2.sh```.
+
+Create ```~/.local/share/applications/oasys2.desktop```:
+
+```
+[Desktop Entry]
+Type=Application
+Name=OASYS2
+Comment=OASYS2 Canvas
+Exec=/home/<path to script>/start_oasys2.sh
+Icon=/home/<path to icon>/oasys2.png
+Terminal=false
+Categories=Science;Education;
+StartupNotify=true
+```
+
+The icon can be found [here](https://anl.box.com/s/c04hm60zlq6ei47wwr5nkhwxsq0idsch).
+
+On a bash terminal, type:
+
+```
+chmod +x ~/.local/share/applications/oasys2.desktop
+update-desktop-database ~/.local/share/applications 2>/dev/null || true
+```
+
+Then:
+
+```
+cp ~/.local/share/applications/oasys2.desktop ~/Desktop/
+chmod +x ~/Desktop/oasys2.desktop
+gio set ~/Desktop/oasys2.desktop metadata::trusted true   # GNOME/Nautilus
+```
+
