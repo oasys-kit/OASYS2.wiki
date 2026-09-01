@@ -73,7 +73,7 @@ Categories=Science;Education;
 StartupNotify=true
 ```
 
-The icon can be found [here](https://anl.box.com/s/c04hm60zlq6ei47wwr5nkhwxsq0idsch).
+Modify the paths according to where you saved the script and where you positioned the icon, that can be downloaded [here](https://anl.box.com/s/c04hm60zlq6ei47wwr5nkhwxsq0idsch).
 
 On a bash terminal, type:
 
