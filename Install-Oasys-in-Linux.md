@@ -90,3 +90,7 @@ chmod +x ~/Desktop/oasys2.desktop
 gio set ~/Desktop/oasys2.desktop metadata::trusted true   # GNOME/Nautilus
 ```
 
+You should see the Oasys2 icon appear on your desktop. Double-clicking it should activate OASYS2.
+
+<img width="388" height="150" alt="icon" src="https://github.com/user-attachments/assets/6264aaa8-3e94-4199-b731-6f900a099fff" />
+
